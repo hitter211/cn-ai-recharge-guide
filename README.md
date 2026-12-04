@@ -348,6 +348,7 @@ Grok 这条线另有一篇操作手册，专讲"账号从哪来"：[Grok 账号�
 **购买路径**
 - [ChatGPT 会员怎么买：四条购买路径的完整操作步骤](docs/chatgpt-huiyuan-goumai.md)
 - [Grok 账号获取方式对照：自注册、代充、买现成号的十项验号清单](docs/grok-zhanghao.md)
+- [X Premium 开通与取消操作手册：三条路径对照、取消核对与 Cursor 验证](docs/x-premium.md)
 
 **判断与防坑**
 - [代充服务商可信度评分卡：12 项自查、话术词典与纠纷处理时间线](docs/kaopu-panduan.md)
