@@ -352,6 +352,7 @@ Grok 这条线另有一篇操作手册，专讲"账号从哪来"：[Grok 账号�
 - [Google AI Pro 学生认证操作手册：三档价格速查、付款页三行核对与正规订阅判断](docs/google-ai-pro-xuesheng.md)
 
 **判断与防坑**
+- [AI 订阅使用技巧手册：额度体检表、任务卡模板与症状排查清单](docs/ai-jiqiao.md)
 - [GPT vs Claude vs Gemini 跨阵营选型手册：按任务对照表、下单核对与到手验号清单](docs/models-hengping.md)
 - [代充服务商可信度评分卡：12 项自查、话术词典与纠纷处理时间线](docs/kaopu-panduan.md)
 - [AI 代充为什么便宜？拆开算一遍成本](docs/daichong-weishenme-pianyi.md)
