@@ -350,6 +350,7 @@ Grok 这条线另有一篇操作手册，专讲"账号从哪来"：[Grok 账号�
 - [Grok 账号获取方式对照：自注册、代充、买现成号的十项验号清单](docs/grok-zhanghao.md)
 - [X Premium 开通与取消操作手册：三条路径对照、取消核对与 Cursor 验证](docs/x-premium.md)
 - [Google AI Pro 学生认证操作手册：三档价格速查、付款页三行核对与正规订阅判断](docs/google-ai-pro-xuesheng.md)
+- [Muse AI 账号获取与接管核对表：注册条件、买号验号与授权清理清单](docs/muse-zhanghao.md)
 
 **判断与防坑**
 - [AI 订阅使用技巧手册：额度体检表、任务卡模板与症状排查清单](docs/ai-jiqiao.md)
