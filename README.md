@@ -343,6 +343,7 @@ Grok 这条线另有一篇操作手册，专讲"账号从哪来"：[Grok 账号�
 - [SuperGrok 与 Grok 档位对照手册：旧名对照、选档清单与验号步骤](docs/supergrok-vs-grok.md)
 - [Gemini API 价格与获取手册：价目底表、key 获取清单与验 key 五步](docs/gemini-api.md)
 - [Claude API 价格与单月花销速算手册：事实底表、成本估算与验 key 步骤](docs/claude-api.md)
+- [ChatGPT API 价格与 key 获取核查手册：价目底表、花销速算与中转站辨识](docs/chatgpt-api.md)
 - [Muse（Meta）国内使用与订阅指南：tokens 与档位](docs/muse-ai-chongzhi.md)
 
 **购买路径**
