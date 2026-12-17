@@ -366,4 +366,5 @@ Grok 这条线另有一篇操作手册，专讲"账号从哪来"：[Grok 账号�
 - [Gemini 学生优惠自查与排查手册：「18 个月」辟谣、SheerID 失败排查](docs/gemini-18geyue.md)
 - [Gemini 4 四款模型选择手册：Neon/Carbon/Hydrogen/Argon 档位对照与开通验证](docs/gemini-4-models.md)
 - [Gemini Carbon（碳）价格与「4 折」核查手册：12-1 涨价前后对照](docs/gemini-carbon.md)
+- [Gemini 4 Neon（氖）选型核查手册：$3/$15 档位、high 思考档对照、Argon 迁移与验号清单](docs/gemini-neon.md)
 - [Gemini Argon（氩）：首款模型退场时间线与使用验证清单](docs/gemini-argon.md)
